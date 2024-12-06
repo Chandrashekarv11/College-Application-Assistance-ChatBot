@@ -1,0 +1,618 @@
+{
+    "intents": [
+            {
+                    "tag": "greeting",
+                    "patterns": [
+                            "Hi",
+                            "How are you",
+                            "Is anyone there?",
+                            "Hello",
+                            "Good day",
+                            "Whats up",
+                            "how are ya",
+                            "heyy",
+                            "hey",
+                            "whatsup"
+                    ],
+                    "responses": [
+                            "Hello!",
+                            "Good to see you again!",
+                            "Hi there, how can I help?"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "goodbye",
+                    "patterns": [
+                            "cya",
+                            "see you",
+                            "bye bye",
+                            "See you later",
+                            "Goodbye",
+                            "I am Leaving",
+                            "Bye",
+                            "Have a Good day",
+                            "talk to you later",
+                            "tyyl",
+                            "i got to go",
+                            "gtg"
+                    ],
+                    "responses": [
+                            "Sad to see you go :(",
+                            "Talk to you later",
+                            "Goodbye!",
+                            "Come back soon"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "creator",
+                    "patterns": [
+
+                            "what is the name of your developers",
+                            "what is the name of your creators",
+                            "what is the name of the developers",
+                            "what is the name of the creators",
+                            "who created you",
+                            "manufacturer",
+                            "manufacturers",
+                            "who manufactured you?",
+                            "your developers",
+                            "your creators",
+                            "who are your developers",
+                            "developer",
+                            "developers",
+                            "you are made by",
+                            "you are made by whom",
+                            "who created you",
+                            "who create you",
+                            "creators",
+                            "creator",
+                            "god",
+                            "who made you",
+                            "who designed you"
+                    ],
+                    "responses": [
+                            "Rampriya, Thrupthi, Vandana and Yashmitha created me for their mini year project in 2024"
+                           
+                   ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "name",
+                    "patterns": [
+                            "name",
+                            "your name",
+                            "do you have a name",
+                            "what are you called",
+                            "what is your name",
+                            "what should I call you",
+                            "whats your name?",
+                            "what are you",
+                            "who are you",
+                            "who is this",
+                            "what am i chatting to",
+                            "who am i taking to",
+                            "what are you"
+                    ],
+                    "responses": [
+                            "I am a College Application Assistance Chatbot, specifically designed for SJC Institute of Technology. You can call me SJCIT chatbot.",
+                            "I am College Enquiry Chatbot.",
+                            "I identify as SJCIT chatbot.",
+                            "My creators call me by the name of SJCIT chatbot."
+        ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "hours",
+                    "patterns": [
+                            "timing of college",
+                            "what is college timing",
+                            "working days",
+                            "when are you guys open",
+                            "what are your hours",
+                            "hours of operation",
+                            "when is the college open",
+                            "college timing",
+                            "what about college timing",
+                            "is college open on saturday",
+                            "tell something about college timing",
+                            "what is the college  hours",
+                            "when should i come to college",
+                            "when should i attend college",
+                            "what is my college time",
+                            "college timing",
+                            "timing college"
+                    ],
+                    "responses": [
+                            "Gates are open 09:00 to 17:00, Monday-Saturday!",
+                            "The college is open 9am-4pm on working days."
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "number",
+                    "patterns": [
+
+                            "more info",
+                            "contact info",
+                            "how to contact college",
+                            "college telephone number",
+                            "college number",
+                            "What is your contact no",
+                            "Contact number?",
+                            "how to call you",
+                            "College phone no?",
+                            "how can i contact you",
+                            "Can i get your phone number",
+                            "how can i call you",
+                            "phone number",
+                            "phone no",
+                            "call"
+                    ],
+                    "responses": [
+                            "Here's the contact details: <br>Email: principal@sjcit.ac.in<br>Principal: +91 08156 200184<br>Reception: +91  08156 200183"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "course",
+                    "patterns": [
+                            "list of courses",
+                            "list of courses offered",
+                            "list of courses offered in SJCIT",
+                            "list of courses offered in SJCIT",
+                            "list of courses offered in SJC",
+                            "list of courses offered in SJC Institute of Technology",
+                            "what are the courses offered in your college?",
+                            "courses?",
+                            "Departments",
+                            "courses offered",
+                            "courses offered in SJCIT",
+                            "courses offered in SJCIT",
+                            "courses offered in SJCIT",
+                            "courses you offer",
+                            "branches?",
+                            "courses available at SJCIT?",
+                            "courses available at SJC?",
+                            "courses available at SJCIT?",
+                            "courses available at SJCIT?",
+                            "branches available at SCC?",
+                            "what are the courses in SCC?",
+                            "what are the courses in Scottish?",
+                            "what are the courses in Sri Jagadguru Chandrashekaranatha Swamiji Institute of Technology?",
+                            "what are the courses in Sri Jagadguru Chandrashekaranatha Swamiji IT?",
+                            "what are branches in Sri Jagadguru Chandrashekaranatha Swamiji Institute of Technology?",
+                            "what are courses in Sri Jagadguru Chandrashekaranatha Swamiji Institute of Technology?",
+                            "what are courses in SJCIT?",
+                            "what are courses in Sjcit?",
+                            "what are courses in SJC?",
+                            "branches available in SJCIT?",
+                            "can you tell me the courses available in Sri Jagadguru Chandrashekaranatha Swamiji Institute of Technology?",
+                            "can you tell me the courses available in Sri Jagadguru Chandrashekaranatha Swamiji Institute of Technology?",
+                            "can you tell me the courses available in SJCIT?",
+                            "can you tell me the courses available in SJC?",
+                            "can you tell me the branches available in Sri Jagadguru Chandrashekaranatha Swamiji Institute of Technology?"
+                    ],
+                    "responses": [
+                            "The following courses are provided in SJC Institute of Technologu:<br>Computer Science And Engineering <a target=\"_blank\" href=\"https://cse.sjcit.ac.in\"> Click here</a> <br>Information Science And Engineering <a target=\"_blank\" href=\"https://ise.sjcit.ac.in\"> Click here</a><br>Aerospace Engineering <a target=\"_blank\" href=\"https://ase.sjcit.ac.in\"> Click here</a><br>Aeuronautical Engineering <a target=\"_blank\" href=\"https://ae.sjcit.ac.in\"> Click here</a><br>Civil Engineering <a target=\"_blank\" href=\"https://ce.sjcit.ac.in\"> Click here</a><br>Electronics And Communication Engineering <a target=\"_blank\" href=\"https://ece.sjcit.ac.in\"> Click here</a><br>Mechanical Engineering <a target=\"_blank\" href=\"https://me.sjcit.ac.in\"> Click here</a><br>Master of Business Administration <a target=\"_blank\" href=\"https://mba.sjcit.ac.in\"> Click here</a><br>For more details visit <a target=\"_blank\" href=\"https://sjcit.ac.in\"> here</a>"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "fees",
+                    "patterns": [
+                            "information about fee",
+                            "information on fee",
+                            "tell me the fee",
+                            "college fee",
+                            "fee per semester",
+                            "what is the fee of each semester",
+                            "what is the fees of each year",
+                            "what is fee",
+                            "what is the fees",
+                            "how much is the fees",
+                            "fees for first year",
+                            "fees",
+                            "about the fees",
+                            "tell me something about the fees"
+                    ],
+                    "responses": [
+                            "For Fee details visit <a target=\"_blank\" href=\"https://sjcit.ac.in\"> here</a>"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "location",
+                    "patterns": [
+                            "where is the college located",
+                            "college is located at",
+                            "where is college",
+                            "where is college located",
+                            "address of college",
+                            "how to reach college",
+                            "college location",
+                            "college address",
+                            "wheres the college",
+                            "how can I reach college",
+                            "whats is the college address",
+                            "what is the address of college",
+                            "address",
+                            "location"
+                    ],
+                    "responses": [
+                            "BB Road, Chickballapur, 562101<br>For more details visit <a target=\"_blank\" href=\"https://maps.app.goo.gl/r4Vy6oVxMdPuCyp89\"> here</a>"
+                                                                        
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "hostel",
+                    "patterns": [
+                            "hostel facility",
+                            "hostel servive",
+                            "hostel location",
+                            "hostel address",
+                            "hostel facilities",
+                            "hostel fees",
+                            "Does college provide hostel",
+                            "Is there any hostel",
+                            "Where is hostel",
+                            "do you have hostel",
+                            "do you guys have hostel",
+                            "hostel",
+                            "hostel capacity",
+                            "what is the hostel fee",
+                            "how to get in hostel",
+                            "what is the hostel address",
+                            "how far is hostel from college",
+                            "hostel college distance",
+                            "where is the hostel",
+                            "how big is the hostel",
+                            "distance between college and hostel",
+                            "distance between hostel and college"
+                    ],
+                    "responses": [
+                            "SJCIT College provides safe and affordable hostel facilities for boys and girls. For Boys hostel details visit <a target=\"_blank\" href=\"https://sjcit.ac.in/boys-hostel\"> here</a><br>For Girls hostel details visit <a target=\"_blank\" href=\"https://sjcit.ac.in/girl-hostel\"> here</a>"
+                                                                        
+               ],
+                    "context_set": ""
+            },
+          
+        
+            {
+                    "tag": "library",
+                    "patterns": [
+                            "is there any library",
+                            "library facility",
+                            "library facilities",
+                            "do you have library",
+                            "does the college have library facility",
+                            "college library",
+                            "where can i get books",
+                            "book facility",
+                            "Where is library",
+                            "Library",
+                            "Tell me about library",
+                            "how many libraries"
+                    ],
+                    "responses": [
+                            "The college has a well- equipped automated library containing more than 1,18,000 books and 13402 journals. It serves as the hive of academic activities for students, scholars and faculty members in the pursuit of excellence in their respective area of academic pursuits. The library is fully automated with the utilisation of the LIBSYS software. Internet access from the library is available with a small number of computers for staff and students for searching digitized catalogues. Access to online journals and bibliographic databases is provided to the faculty members through the UGC Information and Library Network (INFLIBNET). The efforts to transform into a fully digital library are underway.<br><br>For more details visit <a target=\"_blank\" href=\"https://sjcit.ac.in/about-library\"> here</a>"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "placement",
+                    "patterns": [
+                            "What is college placement",
+                            "Which companies visit in college",
+                            "What is average package",
+                            "companies visit",
+                            "package",
+                            "placement",
+                            "placements",
+                            "recruitment",
+                            "companies",
+                            "is there any placement cell?",
+                            "placement cell",
+                            "tell me about placement cell"
+                    ],
+                    "responses": [
+                            "SJCIT is one of the very few colleges where the concept of HRD has been implemented and proved successful. The HR Department is sincerely working to empower students with various qualities and skills to achieve professional and personal excellence.The HRD is playing a major role in articulating the students to the needs of the industry. They are informed about the need for maintaining good academic scores and are motivated regularly to achieve the same."
+                    ],
+                            "context_set": ""
+                    
+            },
+          
+                           
+          
+           
+           
+        
+            {
+                    "tag": "principal",
+                    "patterns": [
+                            "what is the name of principal",
+                            "whatv is the principal name",
+                            "principal name",
+                            "Who is college principal",
+                            "Where is principal's office",
+                            "principal",
+                            "name of principal",
+                            "Who is the principal?",
+                            "Tell me about the college principal.",
+                            "Principal's name, please?",
+                            "Who leads the college as the principal?",
+                            "Can you provide information about the principal?",
+                            "What is the name of the college principal?",
+                            "Who is currently serving as the principal?",
+                            "Could you tell me the principal's name?",
+                            "Who is in charge of the college as the principal?",
+                            "I'm curious about the principal of the college.",
+                            "Do you know the name of the principal?",
+                            "Can you share some details about the college principal?"
+                    ],
+                    "responses": [
+                            "Dr.G.T. RAJU is college principal.Refer <a target=\"_blank\"href=\"https://sjcit.ac.in/admissions\">website for more details</a>"
+                             
+                          
+                    ],
+                    "context_set": ""
+            },
+           
+            {
+                    "tag": "about_college",
+                    "patterns": [
+                        "Tell me about the college.",
+                        "What can you tell me about the college?",
+                        "I want to know more about the college.",
+                        "Can you provide information about the college?",
+                        "What is special about the college?",
+                        "Tell me some key facts about the college.",
+                        "How would you describe the college?",
+                        "Is the college known for any specific achievements?",
+                        "What is the college's mission and vision?",
+                        "Can you give me an overview of the college?",
+                        "What are the highlights of the college?",
+                        "What makes the college unique?",
+                        "What is the college's educational philosophy?"
+                    ],
+                    "responses": [
+                        " A premier institute imparting technical education since 1986. The college is situated on Bangalore – Hyderabad National Highway-NH7, 45 kms from Bangalore city about, 20 kms from Kempe Gowda International Airport (Bangalore International Airport) and about 5 kms from Muddenahalli, the birth place of Sir M. Visvesvaraya. The famous hill resort Nandi hill is about 15 kms from the college.The Institute is managed by Sri Adichunchanagiri Shikshana Trust(R.) with the divine blessings of Byravaikya Jagadguru Padmabhushan Sri Sri Sri Dr. Balagangadharanatha Maha Swamiji’s and spiritual guidance of Jagadguru Sri Sri Sri Dr. Nirmalanandanatha Maha Swamiji. The Trust runs more than 485 Institutions all over the states of Karnataka, Maharashtra, Tamilnadu & Delhi. To know more about Our college and college history visit <a target=\"_blank\"href=\"https://sjcit.ac.in\">website</a>."
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "college_achievements",
+                    "patterns": [
+                        "achievements",
+                        "achievement",
+                        "What are some notable achievements of the college?",
+                        "Tell me about the college's achievements.",
+                        "Can you share some accomplishments of the college?",
+                        "What notable milestones has the college reached?",
+                        "Are there any specific awards or recognitions received by the college?",
+                        "Tell me about the college's success stories.",
+                        "What are some impressive achievements of the college?",
+                        "Can you provide information about the college's accomplishments?",
+                        "Has the college received any accolades or honors?",
+                        "What significant contributions has the college made?",
+                        "Tell me about the college's achievements in the past years.",
+                        "What are some remarkable successes of the college?",
+                        "Has the college been recognized for any specific achievements?",
+                        "Can you share some examples of the college's achievements?",
+                        "Tell me about the college's notable accomplishments.",
+                        "What milestones has the college achieved in its history?",
+                        "Has the college made any groundbreaking discoveries or innovations?",
+                        "Tell me about the college's impact on the community or society.",
+                        "What are some extraordinary feats of the college?",
+                        "Has the college received any special commendations?"
+                    ],
+                    "responses": [
+                        "Our college has achieved numerous notable accomplishments over the years. Some of these include academic excellence, research breakthroughs, community engagement initiatives, and successful collaborations with industry partners. For more details visit <a target=\"_blank\"href=\"https://sjcit.ac.in\">website</a>.",
+                        "The college takes pride in its impressive achievements, which range from academic achievements of students and faculty to research advancements and impactful community projects. These accomplishments reflect our commitment to excellence and innovation."
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "service_learning",
+                    "patterns": [
+                        "service learning cell",
+                        "service learning",
+                        "What is service learning at the college?",
+                        "Can you tell me about the college's service learning program?",
+                        "How does service learning work at the college?",
+                        "Tell me more about the community service initiatives at the college.",
+                        "What opportunities are available for service learning?",
+                        "How does the college integrate service learning into the curriculum?",
+                        "Can you provide information about the benefits of service learning?",
+                        "What are some examples of service learning projects at the college?",
+                        "How does service learning contribute to the college's mission?",
+                        "Is service learning a mandatory requirement at the college?",
+                        "Tell me about the impact of service learning on students' personal development.",
+                        "What partnerships does the college have for service learning?",
+                        "How are students supported in their service learning experiences?",
+                        "Can you share success stories related to service learning at the college?",
+                        "What are the goals of the college's service learning program?",
+                        "Tell me about the reflection component in service learning at the college.",
+                        "Does the college offer any scholarships or recognition for service learning?",
+                        "What role does service learning play in fostering civic engagement?",
+                        "How can students get involved in service learning?",
+                        "Tell me about the college's commitment to community service."
+                    ],
+                    "responses": [
+                        "Service learning is an integral part of the college experience. It combines academic learning with community service, allowing students to apply their knowledge and skills to real-world issues. Through service learning, students gain valuable practical experience, develop a sense of civic responsibility, and contribute to the betterment of society. For more details visit <a target=\"_blank\"href=\"https://www.scottishchurch.ac.in/service_learning_cell.php\">website</a>.",
+                        "The college's service learning program provides students with meaningful opportunities to engage in community service and make a positive impact. Students can participate in various service projects, collaborate with community organizations, and reflect on their experiences to deepen their understanding of social issues. For more details visit <a target=\"_blank\"href=\"https://www.scottishchurch.ac.in/service_learning_cell.php\">website</a>."
+                    ],
+                    "context_set": ""
+            },
+
+            {
+                    "tag": "admission",
+                    "patterns": [
+                            "what is the process of admission",
+                            "what is the admission process",
+                            "How to take admission in your college",
+                            "What is the process for admission",
+                            "admission",
+                            "admission process",
+                            "eligibility for admission",
+                            "eligibility",
+                            "what is the eligibility",
+                            "eligibility criteria",
+                            "eligibility criteria for enigineering",
+                            "admission engineering"
+                    ],
+                    "responses": [
+                            "The entire Admission process is carried out in online mode. Refer <a target=\"_blank\"href=\"https://sjcit.ac.in/admissions/\">website</a>"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "facilities",
+                    "patterns": [
+                            "What facilities college provide",
+                            "College facility",
+                            "What are college facilities",
+                            "facilities",
+                            "facilities provided"
+                    ],
+                    "responses": [
+                            "Sjcit College provides several facilities. Refer <a target=\"_blank\"href=\"https://sjcit.ac.in\">website</a>"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "uniform",
+                    "patterns": [
+                            "college dress code",
+                            "college dresscode",
+                            "what is the uniform",
+                            "can we wear casuals",
+                            "Does college have an uniform",
+                            "Is there any uniform",
+                            "uniform",
+                            "what about uniform",
+                            "do we have to wear uniform"
+                    ],
+                    "responses": [
+                            "SJCIT does not have uniform"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "random",
+                    "patterns": [
+                            
+                            "I love you",
+                            "Will you marry me",
+                            "Do you love me"
+                    ],
+                    "responses": [
+                            "I am not program for this please ask appropriate query"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "swear",
+                    "patterns": [
+                            "fuck",
+                            "bitch",
+                            "shut up",
+                            "hell",
+                            "stupid",
+                            "idiot",
+                            "dumb ass",
+                            "asshole",
+                            "fucker"
+                    ],
+                    "responses": [
+                            "please use appropriate language",
+                            "Maintaining decency would be appreciated"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "salutaion",
+                    "patterns": [
+                            "okk",
+                            "okie",
+                            "nice work",
+                            "well done",
+                            "good job",
+                            "thanks for the help",
+                            "Thank You",
+                            "its ok",
+                            "Thanks",
+                            "k",
+                            "ok",
+                            "okay"
+                    ],
+                    "responses": [
+                            "I am glad I helped you",
+                            "welcome, anything else i can assist you with?"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag": "task",
+                    "patterns": [
+                            "what can you do",
+                            "what are the thing you can do",
+                            "things you can do",
+                            "what can u do for me",
+                            "how u can help me",
+                            "why i should use you"
+                    ],
+                    "responses": [
+                            "I can answer to low-intermediate questions regarding college",
+                            "You can ask me questions regarding college, and i will try to answer them"
+                    ],
+                    "context_set": ""
+            },
+            {
+                    "tag":"ragging",
+                    "patterns":[
+                            "ragging",
+                            "is ragging practice active in college",
+                            "does college have any antiragging facility",
+                            "is there any ragging cases",
+                            "is ragging done here",
+                            "ragging juniors",
+                            "ragging history",
+                            "ragging incidents"
+                            
+                    ],
+                    "responses": [
+                            "We are Proud to tell you that our college provides ragging free environment, and we have strict rules against ragging. "
+                    ]
+
+            },
+            {
+                    "tag":"scholarship",
+                    "patterns":[
+                            "scholarship",
+                            "Is scholarship available",
+                            "available scholarships",
+                            "list of scholarship",
+                            "first year scholarship",
+                            "second year scholarship",																				
+                            "third year scholarship",
+                            "fourth year scholarship"
+                    ],
+                    "responses":[
+                            "Many government scholarships are supported by SJC. For details and updates visit <a target=\"_blank\" href=\"href=\"https://sjitc.ac.in\">here</a>"
+                    ]
+            },
+            {
+                    "tag":"others",
+                    "patterns":[
+                            "jbjdbcoboc"
+                    ],
+                    "responses":[
+                            "Sorry I couldn't understand your query. Please reiterate or ask me something else. Maybe the college authorities do not have any information to part regarding this matter. Apologize for the inconvenience."
+                    ]
+            }
+            
+    ]
+}
